@@ -9,3 +9,9 @@ My goal is to put this mod into a Paper server with [Skript](https://github.com/
 Join [MTskR Discrd](http://discord.gg/kSSmEyVSRR) for more help!
 
 See more on [MTskR web](https://mtskr.up.railway.app).
+
+## Wiki Pages:
+* [Installation](https://github.com/ryanpeng69/mtskr/wiki/Installation)
+* [Translating](https://github.com/ryanpeng69/mtskr/wiki/Translating)
+* [Creating a Railway System](https://github.com/ryanpeng69/mtskr/wiki/Creating-a-Rail-System)
+* [Using Resource Packs](https://github.com/ryanpeng69/mtskr/wiki/Using-resource-packs)
