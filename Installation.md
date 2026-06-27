@@ -1,15 +1,15 @@
 ## Table of contents:
 If you don't know how to make a server, see these:
 
-* [I know nothing about making servers](https://github.com/ryanpeng69/mtskr/wiki/Installation/_edit#i-know-nothing-about-making-servers)
-* [A. Installing Server](https://github.com/ryanpeng69/mtskr/wiki/Installation/_edit#a-installing-server)
-    * [1. Download PaperMC](https://github.com/ryanpeng69/mtskr/wiki/Installation/_edit#1-download-papermc)
-    * [2. Creating the Server](https://github.com/ryanpeng69/mtskr/wiki/Installation/_edit#2-creating-the-server)
-* [B. Installing Plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/_edit#b-installing-plugins)
+* [I know nothing about making servers](https://github.com/ryanpeng69/mtskr/wiki/Installation/#i-know-nothing-about-making-servers)
+* [A. Installing Server](https://github.com/ryanpeng69/mtskr/wiki/Installation/#a-installing-server)
+    * [1. Download PaperMC](https://github.com/ryanpeng69/mtskr/wiki/Installation/#1-download-papermc)
+    * [2. Creating the Server](https://github.com/ryanpeng69/mtskr/wiki/Installation/#2-creating-the-server)
+* [B. Installing Plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/#b-installing-plugins)
 
 If you can make a paper server, all you need are here:
 
-* [B. Installing Plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/_edit#b-installing-plugins)
+* [B. Installing Plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/#b-installing-plugins)
 
 ## I know nothing about making servers
 
@@ -24,7 +24,7 @@ Check [Minecraft Wiki](https://minecraft.fandom.com/wiki/Server_software) for mo
 
 ## A. Installing Server
 
-> The steps below is for local host, if you are using a host provider, head to [B. Installing plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/_edit#b-installing-plugins)
+> The steps below is for local host, if you are using a host provider, head to [B. Installing plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/#b-installing-plugins)
 
 > You should have installed Java
  
