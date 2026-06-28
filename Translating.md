@@ -23,8 +23,8 @@ The language will be changed when players change their client language or typed 
 3. For the tutorial author, you may add "translated by ... on %date%"
 
 ```yml
-lang_info: "&6English US &7- &eOfficial Language Made By &6RyanPeng69"
-other_keys: "en_au, en_ca, en_gb, en_nz, en_pt, en_ud, enp, enws, lol_us"
+other_keys: "en_au, en_ca, en_gb, en_nz, en_pt, en_ud, enp, enws, lol_us" # Please change this one.
+language_changed: "&eYou language have been changed to the &6official &elanguage &6en_us &eby &6RyanPeng69" # Please change this one.
 ```
 
 `other_keys`: Alternative keys that will use this lang when there isn't a file for it. If no lang file that match player's language, it will look here. If still no, use the default `en_us`. (For `en_us`, this line is useless because it's the default.)
