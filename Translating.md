@@ -6,7 +6,7 @@ The language of players is stored in `{-MTskR::lang::%player%}`.
 
 The language will be changed when players change their client language or typed command `/mtskr lang <key>`
 
-> If your server already have a lang system, sync `{-MTskR::lang::%player%}` with your variable.
+> If your server already have a lang system, do `set {-MTskR::lang::%player%} to best mtskr language for {your_variable::%player%}`
 
 ## Creating Language Files
 
