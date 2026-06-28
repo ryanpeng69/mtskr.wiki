@@ -15,3 +15,4 @@ See more on [MTskR web](https://mtskr.up.railway.app).
 * [Translating](https://github.com/ryanpeng69/mtskr/wiki/Translating)
 * [Creating a Railway System](https://github.com/ryanpeng69/mtskr/wiki/Creating-a-Rail-System)
 * [Using Resource Packs](https://github.com/ryanpeng69/mtskr/wiki/Using-resource-packs)
+* [API](https://github.com/ryanpeng69/mtskr/wiki/API)
