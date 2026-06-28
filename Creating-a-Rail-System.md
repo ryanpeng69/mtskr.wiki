@@ -1,8 +1,8 @@
-# Creating a Rail System
+# A. Learning about items
 
 ## Rail Nodes
 
-Rail nodes are used to connect rails. 
+Rail nodes are used to connect rails.
 
 Unlike other items and blocks, **Rail Node** is a normal stone button with name and lore, you may get it directly from the creative tab or from MTskR items GUI.
 
@@ -42,10 +42,13 @@ This connector is useful when you want a train to travel back and forth along th
 Siding rails are used to spawn and start trains.
 
 #### Siding Rail Connectors
+
 When connecting siding rail, it will create a siding rail from loc1 to loc2 and a normal rail from loc2 to loc1. The normal rail will be useful when your trains go out and back at the same side of a siding.
 
 #### Siding Configuration
+
 Once a siding rail is placed, sneak right click the start node (loc1) of the siding with a **brush** to edit it:
+
 * **Train Model:** Choose the train for the siding.
 * **Route:** Select a route made with a route creator.
 * **Takeoff Interval (Schedule):** The delay for how often a train will depart from the siding along its route. The train will not start if this value is 0.
@@ -56,13 +59,13 @@ Platforms rails are the place for your trains to stop and pickup passengers.
 
 #### Platform Rail Connectors
 
-The platform rail connector will create a one-way platform from loc1 to loc2. 
+The platform rail connector will create a one-way platform from loc1 to loc2.
 
 #### Platform Configuration
+
 Using the same method as editing sidings, platforms have the following configuration:
 
 * **Station Name:** Sets the display name for the station platform.
-* **Station Color:** Sets the hex color code of the station, will be used on name.
 * **Stop Time:** Configures how long a train will hold its doors open at this platform before continuing its route. This value must be between 5 and 60 seconds.
 
 ### Turnback Rails
@@ -72,3 +75,60 @@ Turnback rails allow trains to travel in both directions like normal rails or tu
 * **Example:** If you connect the rail node at `0,0,0` to the node at `0,0,5`, the train can move from `0,0,0` to `0,0,5`, or from `0,0,5` to `0,0,0`. It can also change the train's direction (`0,0,0` → `0,0,5` → `0,0,0` or `0,0,5` → `0,0,0` → `0,0,5`).
 
 This connector is useful for terminal platforms or other places where train needs to change its direction of travel without a "U".
+
+# B. Creating a Rail System
+
+## 1. Create Sidings
+
+1. Place a rail node.
+
+2. Place another one on the same x or z.
+    Make sure the length(distance between these 2 nodes) is not smaller than the train length. Recommend more than 10 blocks.
+
+3. Connect these 2 nodes with a `Siding Rail Connector`.
+    The train will move away the siding from the second node you clicked, meaning the directions of the siding is the direction of the train.
+
+## 2. Create Platforms
+
+1. Choose a place you want the train to stop at.
+
+2. Create a platform rail using a `Platform Rail Connector` just as creating sidings.
+    Platforms are one direction rails, you have to stack the rail from another direction to allow trains from another side.
+
+3. Add as much platforms around the world as you want.
+
+## 3. Connecting Rails
+
+1. Use the normal rail connectors to connect your sidings to the platforms. Make sure the rail can lead the train back to the siding.
+    The one way rail connector and the double way rail connector.
+
+2. Take out a `Route Creator`.
+
+3. Click on must have nodes for your train, the trains for this route will pass these nodes. More nodes will be calculated when the route is loaded by a siding.
+    You don't have to select every nodes, but it will improve the calculation when you have a complex system.
+
+4. Sneak right click with the same route creator, it will open a dialog to create route.
+
+5. Write a name and select a color for the new route.
+
+6. Click `Create`.
+
+## 4. Modifing Sidings
+
+1. Take `MTskR Brush`.
+
+2. Sneak click on the first node of the siding to open dialog.
+    The node that you clicked first to create the siding.
+
+3. The schedule decides how long the train will takeoff. You can modify it if you want, click `update' when done editing name or schedule.
+
+4. Select the train for the siding. If you don't hava any trains, do `/mtskr model download` or visit [the web](https://mtskr.up.railway.app/models) to download one.
+
+5. Select the route you just created in `Select Route`.
+
+6. Click on `Refresh Route`, it will calculate the path passing all mentioned nodes and back to the siding. Trains will start moving.
+   As modifing sidings, you can customize a platform with the same way.
+
+Enjoy your journey, have fun!
+
+Ask for more help in [Discord](https://discord.gg/kSSmEyVSRR).
