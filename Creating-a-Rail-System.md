@@ -43,7 +43,7 @@ Siding rails are used to spawn and start trains.
 
 #### Siding Rail Connectors
 
-When connecting siding rail, it will create a siding rail from loc1 to loc2 and a normal rail from loc2 to loc1. The normal rail will be useful when your trains go out and back at the same side of a siding.
+When connecting siding rail, it will create a siding rail from loc1 to loc2. The train can come back from both directions.
 
 #### Siding Configuration
 
