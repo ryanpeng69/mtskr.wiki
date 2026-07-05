@@ -1,4 +1,4 @@
-<img width="1700" height="600" alt="MTskR Banner" src="https://github.com/user-attachments/assets/d159ed40-3479-4abb-baa7-333b8706d91e" />
+<img width="1360" height="480" alt="MTskR Banner" src="https://github.com/user-attachments/assets/d159ed40-3479-4abb-baa7-333b8706d91e" />
 
 # MTskR: Minecraft TrainSkript Railway
 
