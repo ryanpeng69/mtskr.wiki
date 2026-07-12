@@ -13,7 +13,7 @@ If you can make a paper server, all you need are here:
 
 ## I know nothing about making servers
 
-Servers provide a place for people everywhere to join the same world.
+Servers allow everyone to join the same world.
 With it, there can be multiple players in one world, playing at the same place.
 
 [MTskR](https://github.com/ryanpeng69/mtskr) made travelling easier with trains, it will more fun if you are not the only one playing.
@@ -24,10 +24,9 @@ Check [Minecraft Wiki](https://minecraft.fandom.com/wiki/Server_software) for mo
 
 ## A. Installing Server
 
-> The steps below is for local host, if you are using a host provider, head to [B. Installing plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/#b-installing-plugins)
+> The steps below are for local host, if you are using a host provider, head to [B. Installing plugins].(https://github.com/ryanpeng69/mtskr/wiki/Installation/#b-installing-plugins)
 
-> You should have installed Java
- 
+> You should have Java installed.
 ### 1. Download PaperMC
 
 Choose a version from [PaperMC Build Explorer](https://fill-ui.papermc.io/projects/paper).
