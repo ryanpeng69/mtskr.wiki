@@ -15,6 +15,8 @@ The language will change automatically when a player changes their client langua
 3. Get the locale code from [Minecraft Wiki](https://minecraft.wiki/w/Language#Languages).
 4. Rename the file to `%locale code in-game%.yml`.
 5. Translate every line.
+6. `[Optional]` Ask an AI to review your file to check if you miss anything by uploading more than 1 language files. (don't need to state)
+7. `[Optional]` Submit your file to [Discord](https://discord.gg/kSSmEyVSRR) to let it show on github and everyone's folder.
 
 ### Rules:
 
@@ -23,10 +25,11 @@ The language will change automatically when a player changes their client langua
 3. Credit yourself as the translation author in `language_changed`.
 4. For the tutorial message, you may add `translated by ... on %date%`.
 5. Follow comments in the file.
+6. State if you **use AI to translate** in `language_changed`.
 
 ```yml
 other_keys: "en_au, en_ca, en_gb, en_nz, en_pt, en_ud, enp, enws, lol_us" # Please change this one.
-language_changed: "&eYou language have been changed to the &6official &elanguage &6en_us &eby &6RyanPeng69" # Please change this one.
+language_changed: "&eYour language has been changed to &6en_us &eby &6RyanPeng69&e." # Please change this line and state if you use AI to translate.
 ```
 
 `other_keys`: Alternative keys that will use this language when a direct file for them doesn't exist. If no language file matches the player's language, the system checks this list. If there is still no match, it falls back to the default `en_us`. (For `en_us`, this line is unnecessary because it is already the default.)
