@@ -1,17 +1,17 @@
 ## Table of contents:
 If you don't know how to make a server, see these:
 
-* [I know nothing about making servers](https://github.com/ryanpeng69/mtskr/wiki/Installation/#i-know-nothing-about-making-servers)
-* [A. Installing Server](https://github.com/ryanpeng69/mtskr/wiki/Installation/#a-installing-server)
+* [A. What is a server](https://github.com/ryanpeng69/mtskr/wiki/Installation/#a-what-is-a-server)
+* [B. Installing Server](https://github.com/ryanpeng69/mtskr/wiki/Installation/#b-installing-server)
     * [1. Download PaperMC](https://github.com/ryanpeng69/mtskr/wiki/Installation/#1-download-papermc)
     * [2. Creating the Server](https://github.com/ryanpeng69/mtskr/wiki/Installation/#2-creating-the-server)
-* [B. Installing Plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/#b-installing-plugins)
+* [C. Installing Plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/#c-installing-plugins)
 
 If you can make a paper server, all you need are here:
 
-* [B. Installing Plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/#b-installing-plugins)
+* [C. Installing Plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/#c-installing-plugins)
 
-## I know nothing about making servers
+## A. What is a server
 
 Servers allow everyone to join the same world.
 With it, there can be multiple players in one world, playing at the same place.
@@ -22,9 +22,9 @@ There are many kinds of server, we are going to use [PaperMC](https://papermc.io
 
 Check [Minecraft Wiki](https://minecraft.fandom.com/wiki/Server_software) for more informations about server softwares.
 
-## A. Installing Server
+## B. Installing Server
 
-> The steps below are for local host, if you are using a host provider, head to [B. Installing plugins].(https://github.com/ryanpeng69/mtskr/wiki/Installation/#b-installing-plugins)
+> The steps below are for local host, if you are using a host provider, head to [B. Installing plugins](https://github.com/ryanpeng69/mtskr/wiki/Installation/#c-installing-plugins).
 
 > You should have Java installed.
 ### 1. Download PaperMC
@@ -33,7 +33,7 @@ Choose a version from [PaperMC Build Explorer](https://fill-ui.papermc.io/projec
 
 > Note that MTskR requires Paper 1.20.5+
 
-It is recommended to use one of the [tested versions](https://github.com/ryanpeng69/mtskr#requirements)
+It is recommended to use one of the [tested versions](https://github.com/ryanpeng69/mtskr#requirements) to save your time.
 
 You may see that they are unsupported, but it is totally fine, it just means there are newer versions.
 <img width="507" height="101" alt="Unsupported img" src="https://github.com/user-attachments/assets/c8884f28-4a32-4edb-a561-4824a076aa51" /> 
@@ -53,15 +53,15 @@ After you have a folder with your paper jar, you can start it with `java -Xms4G 
 After the start command is ran, you should see something like this:
 <img width="787" height="470" alt="image" src="https://github.com/user-attachments/assets/5857a9f8-d7df-469d-b3ed-aca6318f853a" />
 
-Click on eula.txt and set the value to `true`
+Open eula.txt and set the value to `true`
 
 Restart server with the same command
 
-After you see `Done (10.961s)! For help, type "help"`, your server is ready. You can now use the ip `localhost` on the same device to join the server.
+After you see something like `Done (10.961s)! For help, type "help"`, your server is ready. You can now use the ip `localhost` on the same device to join the server. This tutorial is not covering ip forwarding.
 
-## B. Installing Plugins
+## C. Installing Plugins
 
-1. Download the [required plugins at README](https://github.com/ryanpeng69/mtskr#requirements) to `plugins\`.
+1. Download the [required plugins](https://github.com/ryanpeng69/mtskr#requirements) to `plugins\`.
 
 2. Restart the server.
 

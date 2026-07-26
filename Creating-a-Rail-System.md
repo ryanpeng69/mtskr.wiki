@@ -104,15 +104,17 @@ This connector is useful for terminal platforms or other places where train need
 
 4. Sneak right click with the same route creator, it will open a dialog to create route.
 
-5. Write a name that ends with `||out` or `.out`, this specify the bound.
+5. Write a name you'd like and choose a color.
+
+    > Good names end with `||Outbound` like MTR, but you can use anything, e.g. `||北上`
 
 6. Click `Create`.
 
-7. Run `/mtskr route` to view created routes and memorize the id of the route you just created. It should be `1` if it is your first route.
+7. Select the must have nodes of `in bound` route for your train.
 
-8. Select the must have nodes of `in bound` route for your train.
+9. Create a route again, and write any name or color again, not required to be the same as the previous one.
 
-9. Create another route using the name `#<id>||in` or `#<id>.in`. Replace `<id>` with the one you got from step 7.
+    > Good names will be the same as the previous one and end with `||Inbound`
 
 ## 4. Modifing Sidings
 
@@ -128,6 +130,6 @@ This connector is useful for terminal platforms or other places where train need
 
 6. Click on `Refresh Route`, it will calculate the path passing all mentioned nodes and back to the siding. Trains will start moving.
 
-Enjoy your journey, have fun! _- RyanPeng69 2026/7/9_
+Enjoy your journey, have fun! _- RyanPeng69 2026/7/26_
 
 Ask for more help in [Discord](https://discord.gg/kSSmEyVSRR).
