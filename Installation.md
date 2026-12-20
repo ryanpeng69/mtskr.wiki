@@ -31,7 +31,7 @@ Check [Minecraft Wiki](https://minecraft.fandom.com/wiki/Server_software) for mo
 
 Choose a version from [PaperMC Build Explorer](https://fill-ui.papermc.io/projects/paper).
 
-> Note that MTskR requires Paper 1.20.5+
+> Note that MTskR requires Paper 1.21.7+
 
 It is recommended to use one of the [tested versions](https://github.com/ryanpeng69/mtskr#requirements) to save your time.
 
